@@ -196,22 +196,3 @@ Particle Slingshot is a result of developments made within the ePIC programme.
 ## License
 
 The license has not been chosen yet. Until a license is added, all rights are reserved by the authors.
-
----
-
-## Magyar leírás
-
-A **Részecske Csúzli** egy böngészőben futó, interaktív részecskefizikai játék, amely az ePIC együttműködés keretében végzett kutatásokra épül. Csúzlival vagy sörétes puskával protonokat, pionokat, elektronokat és müonokat lőhetsz egy szimulált kaloriméterbe. A felvillanó záporok az ePIC LFHCAL detektoráról készült GEANT4-szimulációk és neurálishálós vizsgálatok modelljeit és paramétereit követik.
-
-**Élő változat:** https://epic-slingshot.netlify.app/
-
-**Főbb funkciók**
-- **Csúzli:** lövésenként egy részecske.
-- **Sörétes puska:** legfeljebb 50 részecskés töltet, részecskénként állítható energiával és állítható szórással.
-- **Négy részecsketípus**, mindegyik a saját fizikájával: hadronzápor, elektromágneses zápor, illetve minimálisan ionizáló nyom.
-- **Cella-, hit- és részecskepálya-nézet**, részecsketípus szerinti színezéssel, amelyet jelölőnégyzetekkel lehet típusonként be- és kikapcsolni.
-- **Rekonstrukció** a lepárolt (PySR) képletekkel, **záporkoordináták** három keretben, **mélységi statisztika** sok eseményből.
-- **Fizika oldal:** kétnyelvű összefoglaló a kutatás eredményeiről.
-- **Kutatócsoport oldal.**
-
-**Helyi futtatás:** nyisd meg az `index.html`-t a böngészőben, vagy indíts egy helyi szervert a `python3 -m http.server 8000` paranccsal. Telepítés és fordítás nem kell.
